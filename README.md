@@ -144,4 +144,4 @@ Two further pairs check the meters: a line with “you” scores higher on emoti
 
 ## License
 
-This repository does not include a license for the application code, and `package.json` does not name one. The font files are Fraunces (copyright 2018, The Fraunces Project Authors) and Outfit (copyright 2021, The Outfit Project Authors), under the SIL Open Font License, Version 1.1. The full text is in [`fonts/OFL.txt`](fonts/OFL.txt).
+The application code is released under the MIT License; the full text is in [`LICENSE`](LICENSE), and `package.json` names it as `"license": "MIT"`. The font files are Fraunces (copyright 2018, The Fraunces Project Authors) and Outfit (copyright 2021, The Outfit Project Authors), under the SIL Open Font License, Version 1.1. The full text is in [`fonts/OFL.txt`](fonts/OFL.txt).
