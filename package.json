@@ -1,6 +1,7 @@
 {
   "name": "hook-roaster",
   "private": true,
+  "license": "MIT",
   "description": "Score a LinkedIn hook, roast it kindly, and get three stronger rewrites. Client-side only.",
   "scripts": {
     "test": "node tests/engine.test.js",
